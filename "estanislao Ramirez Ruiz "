@@ -1,0 +1,106 @@
+<html>
+<head>
+<title>1ra de sophia</title>
+</head>
+<body bgcolor="white">
+<h1>Encabezado<h1><!--De h1 a h6-->
+
+
+<h1>CECYT3<br>"Estanislao Ramirez Ruiz"
+<h2>CECYT3<br>"Estanislao Ramirez Ruiz"
+<h3>CECYT3<br>"Estanislao Ramirez Ruiz"
+<h4>CECYT3<br>"Estanislao Ramirez Ruiz"
+<h5>CECYT3<br>"Estanislao Ramirez Ruiz"
+<h6>CECYT3<br>"Estanislao Ramirez Ruiz"
+
+<h1>Formato Basico de texto</h1>
+<!--negritas,cursiva,subrayado,tachado,grande,pequeño,subindice y supeerindice-->
+
+<b>Voca 3</b>
+<i>Voca 3</i>
+<u>Voca 3</u>
+<strike>Voca 3</strike>
+<big>Voca 3</big>
+<small>Voca 3</small>
+
+H<sub>2</sub>O
+x<sup>10</sup>
+<br>
+<b><i><u><big>Sophia</big></u></i></b>
+
+<h1>Formato de fuente</h1>
+<!--Fuente,tamaño y color-->
+<h3>Fuente</h3>
+
+<font face="Comic sans">IPN</font>
+
+<font face="Centhury goth">IPN</font><br>
+<font face="Cambria Math">IPN</font><br>
+<font face="Candara">IPN</font><br>
+
+<h3>Tamaño</b3>
+<!--del 1 al 7-->
+<font size="1">IPN</font><br> 
+<font size="2">IPN</font><br> 
+<font size="3">IPN</font><br> 
+<font size="4">IPN</font><br> 
+<font size="5">IPN</font><br> 
+<font size="6">IPN</font><br> 
+<font size="7">IPN</font><br> 
+<h3>Color</h3>
+<font color="363F78">IPN</font>
+<font color="4E3678">IPN</font>
+<font color="2B5982">IPN</font>
+<font color="2B2E82">IPN</font>
+<font color="542B82">IPN</font>
+<font color="158599">IPN</font>
+<font color="154399">IPN</font>
+<br>
+<font face="magneto"size="5"color="pink">Sophia</font>
+
+
+<blockquote>Computacion Basica II</blockquote>
+<blockquote>Computacion Basica II</blockquote>
+<blockquote>Computacion Basica II</blockquote>
+
+
+
+
+
+
+<h1>Sangria</h1>
+<blockquote>Computacion Basica II</blockquote>
+<blockquote>Conoce el legado y la evolución de nuestra unidad académica con historia, tradición y compromiso con la excelencia educativa. Décadas de formación técnica y valores que han forjado generaciones de estudiantes.</blockquote>
+Mision
+<p>El Centro de Estudios Científicos y Tecnológicos No. 3 "Estanislao Ramírez Ruiz", es una institución academia del área de Ingeniería y Ciencias Físico-Matemáticas en el Nivel Medio Superior del Instituto Politécnico Nacional, que forma personas con conocimientos, principios y valores; comprometidas con el desarrollo social y sustentable; a través de programas académicos de calidad en modalidad presencial de Técnico en Aeronáutica, Computación, Manufactura Asistida por Computadora, Sistemas Automotrices, Sistemas de Control Eléctrico, Sistemas Digitales y el Programa de modalidad mixta en Computación; conjuntamente con procesos e infraestructura certificados y personal capacitado, para contribuir al progreso de nuestro Mexico.</p>
+Vision
+<p>Institución educativa del Nivel Medio Superior líder y vanguardista en el ámbito nacional e internacional mediante sus procesos académicos-administrativos eficientes, definidos por la ética y transparencia, socialmente responsable por sus contribuciones innovadoras al crecimiento científico y tecnológico que aportan valor al desarrollo global.</p>
+
+
+Mision
+<p align="center">El Centro de Estudios Científicos y Tecnológicos No. 3 "Estanislao Ramírez Ruiz", es una institución academia del área de Ingeniería y Ciencias Físico-Matemáticas en el Nivel Medio Superior del Instituto Politécnico Nacional, que forma personas con conocimientos, principios y valores; comprometidas con el desarrollo social y sustentable; a través de programas académicos de calidad en modalidad presencial de Técnico en Aeronáutica, Computación, Manufactura Asistida por Computadora, Sistemas Automotrices, Sistemas de Control Eléctrico, Sistemas Digitales y el Programa de modalidad mixta en Computación; conjuntamente con procesos e infraestructura certificados y personal capacitado, para contribuir al progreso de nuestro Mexico.</p>
+Vision
+<p align="justify">Institución educativa del Nivel Medio Superior líder y vanguardista en el ámbito nacional e internacional mediante sus procesos académicos-administrativos eficientes, definidos por la ética y transparencia, socialmente responsable por sus contribuciones innovadoras al crecimiento científico y tecnológico que aportan valor al desarrollo global.</p>
+
+<h1>Marquesinas</h1>
+<marquee>Sophia</marquee>
+<!--Direccion,izq,derecha,arriba y abajo-->
+<marquee direction="right">Sophia</marquee>
+<marquee direction="up">Sophia</marquee>
+<marquee direction="down">Sophia</marquee>
+<marquee direction="left"<sophia</marquee>
+
+<!--velocidad-->
+<marquee scrolldelay="100">Sophia<marquee>
+<marquee scrolldelay="500">Sophia<marquee>
+
+<!--Comportamiento-->
+<marquee behavior="alternative">Sophia</marquee>
+<marquee behavior="slide">Sophia</marquee>
+<marquee behavior="scrollia>Sophia</marquee>
+<!--Color-->
+<marquee bgcolor="blue">Sophia</marquee>
+<marquee behavior="alternative"bgcolor="lime"height="70"width="300"direction="up">Sophia</marquee>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</body>
+</html>
